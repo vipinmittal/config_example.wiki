@@ -1,0 +1,1 @@
+This repository is created for Drupal developer who would like to create form using Drupal 8 form API and store data in config table. Once the data stored, it is retrieval anywhere through the simple code.
